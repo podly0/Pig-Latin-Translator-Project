@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36616.10 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Translator_Pig", "Translator_Pig.csproj", "{A2100A1A-6BD7-4C45-8BE4-7DD506B3D46E}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{A2100A1A-6BD7-4C45-8BE4-7DD506B3D46E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A2100A1A-6BD7-4C45-8BE4-7DD506B3D46E}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A2100A1A-6BD7-4C45-8BE4-7DD506B3D46E}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A2100A1A-6BD7-4C45-8BE4-7DD506B3D46E}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {548195C3-3F63-4D00-B384-F07F32FE62C4}
+	EndGlobalSection
+EndGlobal

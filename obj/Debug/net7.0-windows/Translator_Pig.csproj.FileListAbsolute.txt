@@ -1,0 +1,16 @@
+C:\Users\tPalen1s\Documents\project 2-1\Translator_Pig\obj\Debug\net7.0-windows\Translator_Pig.Form1.resources
+C:\Users\tPalen1s\Documents\project 2-1\Translator_Pig\obj\Debug\net7.0-windows\Translator_Pig.csproj.GenerateResource.cache
+C:\Users\tPalen1s\Documents\project 2-1\Translator_Pig\obj\Debug\net7.0-windows\Translator_Pig.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\tPalen1s\Documents\project 2-1\Translator_Pig\obj\Debug\net7.0-windows\Translator_Pig.AssemblyInfoInputs.cache
+C:\Users\tPalen1s\Documents\project 2-1\Translator_Pig\obj\Debug\net7.0-windows\Translator_Pig.AssemblyInfo.cs
+C:\Users\tPalen1s\Documents\project 2-1\Translator_Pig\obj\Debug\net7.0-windows\Translator_Pig.csproj.CoreCompileInputs.cache
+C:\Users\tPalen1s\Documents\project 2-1\Translator_Pig\bin\Debug\net7.0-windows\Translator_Pig.exe
+C:\Users\tPalen1s\Documents\project 2-1\Translator_Pig\bin\Debug\net7.0-windows\Translator_Pig.deps.json
+C:\Users\tPalen1s\Documents\project 2-1\Translator_Pig\bin\Debug\net7.0-windows\Translator_Pig.runtimeconfig.json
+C:\Users\tPalen1s\Documents\project 2-1\Translator_Pig\bin\Debug\net7.0-windows\Translator_Pig.dll
+C:\Users\tPalen1s\Documents\project 2-1\Translator_Pig\bin\Debug\net7.0-windows\Translator_Pig.pdb
+C:\Users\tPalen1s\Documents\project 2-1\Translator_Pig\obj\Debug\net7.0-windows\Translator_Pig.dll
+C:\Users\tPalen1s\Documents\project 2-1\Translator_Pig\obj\Debug\net7.0-windows\refint\Translator_Pig.dll
+C:\Users\tPalen1s\Documents\project 2-1\Translator_Pig\obj\Debug\net7.0-windows\Translator_Pig.pdb
+C:\Users\tPalen1s\Documents\project 2-1\Translator_Pig\obj\Debug\net7.0-windows\Translator_Pig.genruntimeconfig.cache
+C:\Users\tPalen1s\Documents\project 2-1\Translator_Pig\obj\Debug\net7.0-windows\ref\Translator_Pig.dll
